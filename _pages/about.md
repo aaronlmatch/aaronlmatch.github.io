@@ -8,13 +8,15 @@ redirect_from:
   - /about.html
 ---
 
-**Earth’s atmosphere** is the stuff of small talk (how about that storm?) and big questions: Why is Earth’s atmosphere the way it is? How is it changing? How should we think about these changes? 
+<!-- **Earth’s atmosphere** is the stuff of small talk (how about that storm?) and big questions: Why is Earth’s atmosphere the way it is? How is it changing? How should we think about these changes?  -->
 
-Weather and climate have enchanted me since I was a child. Now, I am an **atmospheric scientist** specializing in the **dynamics and photochemistry of the coupled stratosphere and troposphere system**. I am also a **climate science communicator**. 
+<!-- Weather and climate have enchanted me since I was a child. Now,  -->
 
-My work builds rigorous understanding of the atmosphere through the analysis of observations and a hierarchy of models ranging from pencil-and-paper theory to high-performance computer models.
+I am an **atmospheric scientist** specializing in the **dynamics and photochemistry of the coupled stratosphere and troposphere system**. I am also a **climate science communicator**. 
 
-I am currently a postdoc working with Peter Hitchcock at Cornell University. We are working to understand how surface warming affects the **tropical tropopause layer** and stratosphere. We are thinking carefully about how the effects of uniform versus patterned warming are mediated through changes in convection, the large-scale circulation, waves, ozone, and water vapor. A key tool we are developing, with Peter Blossey and Blaz Gasparini, is the first-ever cloud-resolving model with a (simplified) representation of ozone photochemistry, which will help us explore fundamental questions about the structure and sensitivities of an atmosphere in **radiative-convective-*photochemical* equilibrium**.
+My work builds rigorous understanding of the atmosphere through the analysis of observations and hierarchies of models ranging from pencil-and-paper theory to high-performance computer models.
+
+I am currently a postdoc working with Peter Hitchcock at Cornell University. We are working to understand how surface warming affects the **tropical tropopause layer** and stratosphere. We are thinking carefully about how the effects of uniform versus patterned warming are mediated through changes in convection, the large-scale circulation, atmospheric waves, ozone, and water vapor. A key tool we are developing, with Peter Blossey and Blaz Gasparini, is the first-ever cloud-resolving model with a (simplified) representation of ozone photochemistry, which will help us explore fundamental questions about the structure and sensitivities of an atmosphere in **radiative-convective-*photochemical* equilibrium**.
 
 Previously, I was an NSF Postdoctoral Research Fellow in Atmospheric and Geospace Sciences with Ed Gerber at NYU. We developed a new explanation for the basic shape of the **ozone layer**, finding that textbook explanations in terms of photochemistry alone omitted the proper effects of transport. We discovered that part of Earth's upper stratosphere is *photochemically destabilizing*, i.e., ozone reductions aloft perturb ultraviolet fluxes to cause further ozone reductions below (the opposite of the well-known phenomenon of "self-healing", which occurs at lower altitudes). We also showed that model-predicted reductions in tropical lower stratospheric ozone due to global warming arise not only from strengthened upwelling, as was well known, but also from tropospheric expansion.
 
