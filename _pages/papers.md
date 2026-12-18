@@ -5,6 +5,11 @@ permalink: /papers/
 author_profile: true
 ---
 
+**Accepted**
+
+N. Jeevanjee, **A. Match**, A. Williams, and N. Tarshish: *Up close and personal: Climate communication in a polarized world*, Bulletin of the Atomic Scientists. January 2027
+
+
 **2026**
 
 **A. Match** & B. Schaffer (co-first authors), and S. Fueglistaler: *On the inherent ambiguity of extreme event costs attributed to climate change*. AGU Advances, 7 (7), [[doi]](https://doi.org/10.1029/2026AV002546)
